@@ -44,7 +44,7 @@
                 <div class="form-input">
                     <form action="{{ url('/register') }}" method="POST">
                         @csrf
-                        <div class="input-box @error('name') is-invalid @enderror">
+                        <div class="input-box">
                             <input type="text" name="name" id="name" oninput="nameInput()" placeholder="Nama"
                                 value="{{ old('name') }}" required>
                             <i class='bx bx-user'></i>

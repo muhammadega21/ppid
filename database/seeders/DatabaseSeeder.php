@@ -27,25 +27,7 @@ class DatabaseSeeder extends Seeder
             'level' => 1,
             'img' => 'user.png'
         ]);
-        // User::factory(3)->create();
-        User::create([
-            'name' => 'Muhammad Ega Dermawan',
-            'username' => 'muhammad-ega-dermawan',
-            'alamat' => 'Payakumbuh',
-            'email' => 'dermawane988@gmail.com',
-            'password' => bcrypt('password'),
-            'level' => 3,
-            'img' => 'user.png'
-        ]);
-        User::create([
-            'name' => 'Fahmi Abdul Aziz',
-            'username' => 'fahmi-abdul-aziz',
-            'alamat' => 'Payakumbuh',
-            'email' => 'fahmi@gmail.com',
-            'password' => bcrypt('password'),
-            'level' => 2,
-            'img' => 'user.png'
-        ]);
+        User::factory(3)->create();
 
         Post::create([
             'title' => 'Ada Luffy Gear 5, Ini Spoiler Anime One Piece 1071',
@@ -70,6 +52,6 @@ class DatabaseSeeder extends Seeder
             'slug' => 'kuliner'
         ]);
 
-        // Post::factory(20)->create();
+        Post::factory(20)->create();
     }
 }
